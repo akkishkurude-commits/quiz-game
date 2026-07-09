@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz Challenge</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="phone-screen">
+
+    <!-- Top bar -->
+    <div class="top-bar">
+      <a href="login.html" class="icon-btn" id="closeBtn">✕</a>
+      <h2>Quiz Challenge</h2>
+      <div class="icon-btn">⋮</div>
+    </div>
+
+    <!-- Start / Welcome screen -->
+<div id="startScreen">
+  <div class="start-content">
+    <div class="start-icon">👋</div>
+    <h2 class="start-welcome" id="welcomeText">Welcome!</h2>
+    <p class="start-subtitle">Ready to test your knowledge?</p>
+
+    <div class="start-question-box">
+      <p>Choose your difficulty</p>
+      <div class="difficulty-row">
+        <button class="diff-btn" data-difficulty="easy">Easy</button>
+        <button class="diff-btn" data-difficulty="medium">Medium</button>
+        <button class="diff-btn" data-difficulty="hard">Hard</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <!-- Quiz screen -->
+    <div id="quizScreen" style="display: none;">
+      <div class="meta-row">
+        <span class="question-count" id="progressText">QUESTION 1 OF 5</span>
+        <span class="timer-pill" id="timerText">⏱ 15s</span>
+      </div>
+
+      <div class="progress-bar">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+
+      <div class="quiz-card">
+        <div class="quiz-icon">🚀</div>
+        <h2 id="question">Loading question...</h2>
+      </div>
+
+      <div class="options" id="optionsContainer">
+        <button class="option-btn" data-letter="A" id="option0"><span class="badge">A</span><span class="opt-text"></span></button>
+        <button class="option-btn" data-letter="B" id="option1"><span class="badge">B</span><span class="opt-text"></span></button>
+        <button class="option-btn" data-letter="C" id="option2"><span class="badge">C</span><span class="opt-text"></span></button>
+        <button class="option-btn" data-letter="D" id="option3"><span class="badge">D</span><span class="opt-text"></span></button>
+      </div>
+
+      <button class="continue-btn" id="continueBtn" disabled>Continue</button>
+    </div>
+
+    <!-- Results screen -->
+    <div id="resultScreen" style="display: none;">
+      <div class="result-trophy">🏆</div>
+      <h2 class="result-title" id="resultTitle">Great Job!</h2>
+      <p class="result-subtitle">Challenge completed successfully</p>
+
+      <p class="final-score-label">FINAL SCORE</p>
+      <div class="final-score" id="finalScore">0/0</div>
+
+      <div class="stats-card">
+        <div class="stat">
+          <div class="stat-icon">⏱</div>
+          <div>
+            <div class="stat-label">Time Spent</div>
+            <div class="stat-value" id="timeSpent">00:00</div>
+          </div>
+        </div>
+        <div class="stat">
+          <div class="stat-icon">🎯</div>
+          <div>
+            <div class="stat-label">Accuracy</div>
+            <div class="stat-value" id="accuracy">0%</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="xp-section">
+        <div class="xp-row">
+          <span>Experience Gained</span>
+          <span id="xpGained">+0 XP</span>
+        </div>
+        <div class="xp-bar">
+          <div class="xp-fill" id="xpFill"></div>
+        </div>
+      </div>
+
+      <button class="continue-btn" id="tryAgainBtn">↻ Try Again</button>
+    </div>
+
+    <!-- Bottom nav -->
+    <div class="bottom-nav">
+      <div class="nav-item active">
+        <span>📖</span>
+        <span>Quiz</span>
+      </div>
+      <a href="leaderboard.html" class="nav-item">
+        <span>🏅</span>
+        <span>Leaderboard</span>
+      </a>
+      <div class="nav-item" id="profileTab">
+        <span>👤</span>
+        <span>Profile</span>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

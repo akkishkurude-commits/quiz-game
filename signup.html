@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sign Up - Quiz Challenge</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="auth-container">
+    <div class="auth-box">
+  <div class="auth-icon">📝</div>
+  <h1>Create Account</h1>
+  <p class="auth-subtitle">Sign up to start the quiz</p>
+
+  <div id="errorMsg" class="error-msg"></div>
+
+  <div class="input-group">
+    <input type="text" id="name" placeholder="Full Name">
+  </div>
+
+  <div class="input-group">
+    <input type="email" id="email" placeholder="Email Address">
+  </div>
+
+  <div class="input-group password-group">
+    <input type="password" id="password" placeholder="Password">
+    <span class="toggle-password" id="togglePassword">👁️</span>
+  </div>
+
+  <button id="signupBtn" class="auth-btn">
+    <span id="btnText">Sign Up</span>
+  </button>
+
+  <p class="auth-switch">Already have an account? <a href="login.html">Log In</a></p>
+</div>
+  </div>
+
+  <script src="signup.js"></script>
+</body>
+</html>
